@@ -61,18 +61,18 @@ Postgraduate period:
 
 - **Z.AI Scholarship 2026**
 - **Baidu Scholarship**
-- **Young Scientists (Ph.D) Fund of the National Natural Science Foundation of China** (<strong class="text-danger">the only recipient in the school, the only F06 (AI category) recipient in the university, ¥300,000</strong>)
+- **Young Scientists (Ph.D) Fund of the National Natural Science Foundation of China**
 - **Innovation Breakthrough Zhenyi Scholarship**
 - **Ant InTech-Future Scholarship**
-- **Young Talent (Ph.D) Development Program of the China Association for Science and Technology** (<strong class="text-danger">the only recipient in the school, ¥40,000</strong>)
-- **SJTU Pacemaker to Merit Student Award** (<strong class="text-danger">top 10 university-wide</strong>)
+- **Young Talent (Ph.D) Development Program of the China Association for Science and Technology**
+- **SJTU Pacemaker to Merit Student Award**
 - **Doctoral National Scholarship**
 - **Master's National Scholarship**
 - **Undergraduate National Scholarship**
-- Outstanding Graduate of Shanghai (**top 3%**)
-- NeurIPS 2024 Top Reviewer Award (**top 10%**)
-- Huawei Fellowship (**top 3%**)
-- HyperGryph Fellowship (**top 3%**)
+- Outstanding Graduate of Shanghai
+- NeurIPS 2024 Top Reviewer Award
+- Huawei Fellowship
+- HyperGryph Fellowship
 - 1st-Class Academic Excellence Scholarship
 - Merit Student of Shanghai Jiao Tong University
 - 1st-Class Academic Scholarship for Graduate Students
