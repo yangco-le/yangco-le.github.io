@@ -61,7 +61,6 @@ Postgraduate period:
 
 - **Young Scientists (Ph.D) Fund of the National Natural Science Foundation of China**
 - **Young Talent (Ph.D) Development Program of the China Association for Science and Technology**
-- **Z.AI Scholarship 2026**
 - **Baidu Scholarship**
 - **Ant InTech-Future Scholarship**
 - **SJTU Pacemaker to Merit Student Award**
